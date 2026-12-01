@@ -26,5 +26,5 @@ I'm a **Cohort 1 Research Fellow** at the **Wave Winter Research Fellowship (Pod
 ---
 
 ### 🎹 Music & ⚽ Sports
-- **Music:** Keyboardist, music production, and composition. Listen to my track here: [`[Paste your song link here]`](https://youtu.be/MVHpDp_NuvA)
+- **Music:** Keyboardist, music production, and composition. Listen to my track here: [`[violets (Acoustic)]`](https://youtu.be/MVHpDp_NuvA)
 - **Sports:** Footballer ([Phantoms FC](https://phantoms-fc.vercel.app))
