@@ -6,7 +6,7 @@ I'm a **Cohort 1 Research Fellow** at the **Wave Winter Research Fellowship (Pod
 
 ### 🔬 Mathematical Research & Preprints
 - **Wave Winter Research Fellowship (Cohort 1 — Pod MATH-02):** Collaborative research in applied mathematics and partial differential equations (Nov 2026 – Jan 2027).
-- **Zenodo Preprint:** *Modular Periodicity* — (https://zenodo.org/records/23062468)
+- **Zenodo Preprint:** [Modular Periodicity](https://zenodo.org/records/23062468)
 - **Core Focus:** Partial Differential Equations (PDEs), Operational Calculus, Vector Calculus, and Numerical Simulations.
 
 ---
